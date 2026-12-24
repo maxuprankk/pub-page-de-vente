@@ -2,11 +2,23 @@
 
 **Ta page montre-t-elle ce qui a donné envie de cliquer sur ta pub ?** Ouvre ton annonce puis sa destination sur mobile. Avant de défiler, essaie de retrouver le bénéfice annoncé, le produit et les conditions de l’offre.
 
-> **Aperçu public** · La méthode et les rapports d’exemple sont consultables. La génération automatique est en cours de validation. Il n’y a pas encore de ZIP installable pour Claude ni de version ChatGPT validée. Le bouton « Download ZIP » de GitHub télécharge les fichiers du dépôt, pas un skill à installer.
+**[Télécharger le skill pour Claude (v1.0)](https://github.com/maxuprankk/pub-page-de-vente/releases/download/v1.0/pub-page-de-vente.zip)** · [Lire un diagnostic](EXEMPLE.md) · [Faire le comparatif à la main](METHODE.md) · [Voir une confirmation partielle](CONFIRMATION.md)
 
-[Lire un diagnostic](EXEMPLE.md) · [Faire le comparatif](METHODE.md) · [Voir une confirmation partielle](CONFIRMATION.md)
+## Le faire faire par Claude
 
-## Essaie sur ta dernière publicité
+Tu donnes ta pub et ta page, Claude te rend un rapport HTML : les deux textes côte à côte, l’écart à traiter en premier et la phrase à corriger quand la règle est connue. Quand une règle manque, il te pose la question.
+
+1. Télécharge le [ZIP du skill](https://github.com/maxuprankk/pub-page-de-vente/releases/download/v1.0/pub-page-de-vente.zip). Prends bien ce lien, pas le bouton « Download ZIP » de GitHub, qui télécharge les fichiers du dépôt.
+2. **Sur claude.ai** : importe le ZIP sans le décompresser dans [tes skills](https://claude.ai/customize/skills/yours), si ton compte accepte les skills personnalisés, puis active `pub-page-de-vente`. **Dans Claude Code** : `unzip pub-page-de-vente.zip -d ~/.claude/skills/`.
+3. Ouvre une nouvelle conversation, colle le texte de ta pub et l’adresse de ta page.
+
+Pour l’essayer avec un exemple fictif :
+
+> France, même bouilloire Orée à 49 €. Pub : « Verse sans éclabousser », gros plan sur le bec pendant le service. Page mobile : titre « La touche rétro de ta cuisine », photo de la bouilloire fermée sur un plan de travail, prix de 49 € et bouton « Ajouter au panier ». Plus bas, une vidéo montre le bec versant de l’eau dans une tasse. Ce sont mes descriptions des images.
+
+**Ce qui est vérifié** (24/12/2026) : cinq essais dans Claude Code, quatre sur des cas fictifs et un sur une vraie page publique avec une pub inventée. L’import du ZIP sur claude.ai n’a pas encore été vérifié, et il n’y a pas de version ChatGPT. Les consignes complètes se lisent dans [SKILL.md](SKILL.md).
+
+## Ou à la main, sur ta dernière publicité
 
 1. Note le passage de l’annonce qui te donne une raison de cliquer. Garde aussi ses conditions et l’image qui démontre le bénéfice.
 2. Ouvre la bonne page pour le même pays, le même produit, la même variante et la même période. Relève le titre, le prix, la première image et le bouton. Puis cherche la preuve plus bas.
@@ -24,11 +36,11 @@
 
 Ces exemples fictifs sont des documents autonomes, sans script ni ressource distante. Ouvre le fichier sur GitHub, utilise **Download raw file** puis ouvre le fichier `.html` dans ton navigateur. Tu peux aussi lire [l’exemple en texte](EXEMPLE.md) directement ici.
 
-- [Une démonstration trop bas sur la page](exemples/bouilloire.html) — le bon produit au bon prix, mais une scène différente à l’arrivée.
-- [Retours offerts · avant confirmation](exemples/retours-v1.html) — la publicité et la page ne donnent pas le même niveau de détail.
-- [Retours offerts · après confirmation](exemples/retours-v2.html) — une fois la politique vérifiée, seule l’accroche de la pub est à corriger.
+- [Une démonstration trop bas sur la page](exemples/bouilloire.html) : le bon produit au bon prix, mais une scène différente à l’arrivée.
+- [Retours offerts · avant confirmation](exemples/retours-v1.html) : la publicité et la page ne donnent pas le même niveau de détail.
+- [Retours offerts · après confirmation](exemples/retours-v2.html) : une fois la politique vérifiée, seule l’accroche de la pub est à corriger.
 
-Les mentions V1 et V2 désignent les étapes du diagnostic, pas des versions installables. Les exemples ont été produits localement sur des textes et des descriptions. Ils ne prouvent ni l’ouverture automatique d’un panneau dans Claude ni la création d’une pièce jointe dans ChatGPT.
+Les mentions V1 et V2 désignent les étapes du diagnostic, pas des versions du skill. Les exemples partent de textes et de descriptions d’images.
 
 ## Ce que tu peux en conclure
 
