@@ -9,10 +9,28 @@
 Tu donnes ta pub et ta page, Claude te rend un rapport HTML : les deux textes côte à côte, l’écart à traiter en premier et la phrase à corriger quand la règle est connue. Quand une règle manque, il te pose la question.
 
 1. Télécharge le [ZIP du skill](https://github.com/maxuprankk/pub-page-de-vente/releases/download/v1.0/pub-page-de-vente.zip). Prends bien ce lien, pas le bouton « Download ZIP » de GitHub, qui télécharge les fichiers du dépôt.
-2. **Sur claude.ai** : importe le ZIP sans le décompresser dans [tes skills](https://claude.ai/customize/skills/yours), si ton compte accepte les skills personnalisés, puis active `pub-page-de-vente`. **Dans Claude Code** : `unzip pub-page-de-vente.zip -d ~/.claude/skills/`.
+2. Installe-le, sur claude.ai ou dans Claude Code (juste en dessous).
 3. Ouvre une nouvelle conversation, colle le texte de ta pub et l’adresse de ta page.
 
-Pour l’essayer avec un exemple fictif :
+### L’installer sur claude.ai
+
+Les skills personnalisés sont ouverts à tous les forfaits, même gratuit.
+
+1. **Active l’exécution de code** : dans Paramètres > Capacités, active « Exécution de code et création de fichiers ». Selon ta version, ce réglage s’appelle « Créer et modifier des fichiers ». Sans lui, le skill ne marche pas.
+2. **Importe le ZIP, sans le décompresser** : ouvre [claude.ai/plugins](https://claude.ai/plugins), clique sur « Ajouter », puis sur « Télécharger un plugin », et choisis `pub-page-de-vente.zip`.
+3. **Vérifie qu’il est activé** : `pub-page-de-vente` apparaît dans tes plugins.
+
+Tu vois encore « Personnaliser » dans la barre latérale ? Va dans Personnaliser > Compétences, clique sur « + », puis « Créer une compétence » et « Télécharger une compétence ».
+
+Avec un compte Team ou Enterprise, c’est l’administrateur qui autorise les skills. Les noms des boutons viennent de [l’aide officielle de Claude](https://support.claude.com/fr/articles/12512180-utiliser-les-competences-dans-claude), lue le 24/12/2026 : ils peuvent changer un peu.
+
+### L’installer dans Claude Code
+
+```bash
+unzip pub-page-de-vente.zip -d ~/.claude/skills/
+```
+
+### L’essayer avec un exemple fictif
 
 > France, même bouilloire Orée à 49 €. Pub : « Verse sans éclabousser », gros plan sur le bec pendant le service. Page mobile : titre « La touche rétro de ta cuisine », photo de la bouilloire fermée sur un plan de travail, prix de 49 € et bouton « Ajouter au panier ». Plus bas, une vidéo montre le bec versant de l’eau dans une tasse. Ce sont mes descriptions des images.
 
